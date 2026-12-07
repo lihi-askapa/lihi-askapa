@@ -2,7 +2,7 @@
 
 **Site Reliability Engineer at Check Point** · AWS · Terraform · CI/CD · AI-driven automation
 
-I run production SaaS for enterprise customers on AWS and Azure (WAF SaaS & CFWaaS), and I like turning repetitive operational work into automation. Former Unit 9900 officer and full-stack developer, now finishing a B.Sc. in Computer Science at HIT (GPA 92.02).
+I run production SaaS for enterprise customers on AWS and Azure (WAF SaaS & CFWaaS), and I like turning repetitive operational work into automation. Former Unit 9900 officer and full-stack developer, now finishing a B.Sc. in Computer Science at HIT (GPA 91.83).
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-lihi--portfolio--site-1f6feb?style=flat)](https://lihi-portfolio-site.onrender.com/)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-lihi--askapa-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/lihi-askapa/)
