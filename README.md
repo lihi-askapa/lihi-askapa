@@ -32,4 +32,4 @@ I run production SaaS for enterprise customers on AWS and Azure (WAF SaaS & CFWa
 
 ## 🎓 Education
 
-B.Sc. Computer Science, Holon Institute of Technology (HIT), evening program. GPA 92.02, graduating 2027.
+B.Sc. Computer Science, Holon Institute of Technology (HIT), evening program. GPA 91.83, graduating 2027.
